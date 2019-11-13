@@ -5,5 +5,4 @@ Today, android games are more popular among children. But mostly it is important
      Number of studies have been reviewed as using math apps for improving student learning, children with communication and social impairment mostly those with Autism Spectrum Disorder (ASD), dyslexia often use educational apps within home and school, the usability of mobile applications for pre scholars likewise researches especially based on children.
     The android game application contains mainly four components as similar applications, learning skills, mathematical skills, and user interface design. To measure the connotation and brain speed of each child the score obtained and the time to finish the puzzle and mathematical equation will be counted. These facts will be used to check the productivity of the app as well as the skills progress of the child. These are the high-level observation from the app that is supposed to be produced.
 
-![Level](C:\Users\Ravishanka Fonseka\Pictures\1.jpg)
 
